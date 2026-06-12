@@ -1,0 +1,6 @@
+@CostosApi_HostAddress = http://localhost:5014
+
+GET {{CostosApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
